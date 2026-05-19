@@ -21,10 +21,10 @@ class LfD(Panda):
         self.recorded_gripper= None
         self.end=False
         self.attractor_distance_threshold=0.05 # If the attractor is larger than the treshold, the robot will wait
-        self.max_gripper_force= 2
+        self.max_gripper_force= 6
 
         self.gripper_close_width = 0
-        self.gripper_open_width  = 0.06
+        self.gripper_open_width  = 0.10 # max is 0.8 
         self.gripper_sensitivity= 0.03
 
         self.listener = Listener(on_press=self._on_press)
